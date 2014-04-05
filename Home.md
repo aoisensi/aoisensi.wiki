@@ -1,1 +1,3 @@
-Welcome to the aoisensi wiki!
+Welcome to the aoisensi memo!
+
+[[boost|boost]]
