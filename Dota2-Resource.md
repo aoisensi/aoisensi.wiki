@@ -1,0 +1,2 @@
+ヒーローアイコン
+resource\flash3\images\miniheroes
