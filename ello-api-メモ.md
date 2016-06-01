@@ -54,13 +54,13 @@ Starredを取得？
 
 
 ## OAuth2
-### /api/oauth/login
-``` json
-{email: "aoisensi@example.com", password: "ezpswd"}
-```
-### /api/oauth/refresh
-#### Headers  
-```
-Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzUxMiJ9.eyJpc3MiOiJFbGxvLCBQQkMiLCJpYXQiOjE0NjQ3NDc3ODMsImp0aSI6IjFmMjQ2NmNhOGE3YzcwOGQ1Njk5YmYyZTI4MTIzMGIzIiwiZXhwIjoxNDY1MzUyNTgzfQ.nni5AlGN0AN17ea-0H6-tsBNMfHzUvsIHWH4_KOjWZhAjvlxPftkORfaS3Ejkd6x8lLITTWHDbGEZ0CGGnQLU-E9WjR_EO3TkXvD8efnnS9Qt1EwMrAyludgh0xKPUCYaFKRL2UaZf3aNOKBjd6cHl0jAwUE_IZ4L0OlzMEpvbznd7IFmInSL5pjCGi-mQXh4tCklyeALmlLZuCPbXOGsdpLTZLxKigCDn2qOX7lGEtpTA0rC-bFGFU8PQmtvCB8DFrSeHkRMeFg0sUpwSlwovv9sQ4KeoK6L3XMPWMjQ91yZEel1WMU8oyzEbz_-DMCdLXOAIONLCHqk7njHLHbbw
-```
+`/api/oauth/login`
+`/api/oauth/refresh`
+### grant_type
+- password
+- client_credentials
+- authorization_code
+- refresh_token
+- urn jwt
+
 rfc7523
