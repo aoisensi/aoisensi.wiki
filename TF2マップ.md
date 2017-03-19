@@ -3,3 +3,6 @@
 
 ## koth_variousrtists_rc4
 Windows98 ゲロマップ
+
+## koth_bomberman_rm_a4a
+ボンバーマン
