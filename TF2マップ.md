@@ -6,3 +6,6 @@ Windows98 ゲロマップ
 
 ## koth_bomberman_rm_a4a
 ボンバーマン
+
+## pl_victoryroad_b1a
+ポケモンエメラルド
