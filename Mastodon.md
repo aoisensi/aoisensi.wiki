@@ -1,4 +1,4 @@
-# My Mastodon Accounts Lists
+# My Mastodon Accounts List
 - [mstdn.jp](https://mstdn.jp/@aoisensi) Primary
 - [mastodon.network](https://mastodon.network/@aoisensi)
 - [mastodon.cloud](https://mastodon.cloud/@aoisensi)
