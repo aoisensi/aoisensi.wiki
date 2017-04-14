@@ -1,1 +1,6 @@
-- [mstdn.jp](https://mstdn.jp/@aoisensi) Main
+# My Mastodon Accounts Lists
+- [mstdn.jp](https://mstdn.jp/@aoisensi) Primary
+- [mastodon.network](https://mastodon.network/@aoisensi)
+- [mastodon.cloud](https://mastodon.cloud/@aoisensi)
+- [pawoo.net](https://pawoo.net/@aoisensi)
+- [mstdn.io](https://mstdn.io/@aoisensi)
