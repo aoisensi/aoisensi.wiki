@@ -5,3 +5,4 @@
 - [pawoo.net](https://pawoo.net/@aoisensi)
 - [mstdn.io](https://mstdn.io/@aoisensi)
 - [mastodon.technology](https://mastodon.technology/@aoisensi)
+- [mastodon.xyz](https://mastodon.xyz/@aoisensi)
